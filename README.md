@@ -1,0 +1,2 @@
+# Gateway5
+The central node for the Sector 5 Gateway initiative. Advanced protocols only
